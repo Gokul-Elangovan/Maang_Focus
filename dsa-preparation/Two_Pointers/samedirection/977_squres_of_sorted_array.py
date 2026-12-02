@@ -34,3 +34,13 @@ def sorted_array(nums):
         #     result
 sorted_array(nums)
 print(result)
+
+# === Revision Notes ===
+# Pattern: Two Pointers — Opposite Direction (Reverse-Fill Output Array)
+# Method:
+#   - Compares abs(nums[left]) vs abs(nums[right]) from both ends of the sorted array.
+#   - Places the larger square at `result[pos]` (starting from pos = len(nums) - 1),
+#     moves the selected pointer inward, and decrements `pos`.
+# Time Complexity: O(N) — single converging pass (avoids O(N log N) re-sort).
+# Space Complexity: O(N) — pre-allocated `result` array of size N.
+# ======================

@@ -29,3 +29,14 @@ def trapping_rain_water(heights):
 res=trapping_rain_water(heights = [4,2,0,3,2,5])
 
 print(res)
+
+# === Revision Notes ===
+# Pattern: Two Pointers — Opposite Direction with Running Prefix/Suffix Max
+# Method:
+#   - Maintains left, right, left_max, and right_max from both ends of `heights`.
+#   - Processes whichever boundary is smaller (`heights[left] <= heights[right]` vs right):
+#     updates the running max when current height is >= max, else accumulates
+#     (side_max - current_height) into `water`, then moves inward.
+# Time Complexity: O(N) — single converging two-pointer pass.
+# Space Complexity: O(1) — constant scalar variables (improves on O(N) prefix/suffix arrays).
+# ======================

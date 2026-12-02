@@ -59,4 +59,15 @@ print(four_sum([2, 2, 2, 2, 2], 8))
 print(four_sum([0, 0, 0, 0], 0))
 print(four_sum([-2,-1,-1,1,1,2,2],0))
 
+# === Revision Notes ===
+# Pattern: Sorting + 2 Nested Fixed Anchors + Two Pointers (Opposite Direction)
+# Method:
+#   - Sorts nums in-place.
+#   - Uses two nested loops (s1 over 0..n-4, s2 over s1+1..n-3), skipping duplicates at both.
+#   - Runs left = s2 + 1 and right = n - 1 toward target, recording valid quadruplets
+#     and skipping consecutive duplicate values on left and right.
+# Time Complexity: O(N^3) — O(N log N) sort + O(N^2) anchor pairs * O(N) two-pointer scan.
+# Space Complexity: O(1) auxiliary (excluding output list `new_value` and Timsort internals).
+# ======================
+
 # [[-3, 1, 2, 3], [-3, 1, 2, 3], [-3, 1, 2, 3], [-2, 0, 2, 3], [-2, 1, 1, 3], [-2, 1, 1, 3], [-1, 0, 1, 3], [-1, 1, 1, 2],[-1, 1, 1, 2], [0, 1, 1, 1]]

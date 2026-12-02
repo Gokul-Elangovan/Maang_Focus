@@ -38,3 +38,14 @@ nums=[1,12,-5,-6,50,3]
 k=4
 result=findMaxAverage(nums,k)
 print(result)
+
+# === Revision Notes ===
+# Pattern: Fixed-Size Sliding Window
+# Method:
+#   - Computes the initial window sum sum(nums[:k]) and initializes max_value.
+#   - Slides right from k to len(nums) - 1, adding incoming nums[right] and
+#     subtracting outgoing nums[right - k], tracking max_value.
+#   - Returns max_value / k (Python 3 float division).
+# Time Complexity: O(N) — O(k) initial sum + (N - k) O(1) window shifts.
+# Space Complexity: O(1) — scalar tracking variables only.
+# ======================

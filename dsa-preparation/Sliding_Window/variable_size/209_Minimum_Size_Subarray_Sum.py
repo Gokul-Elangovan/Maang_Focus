@@ -64,3 +64,14 @@ nums=[2,3,1,2,4,3,7]
 print(float("inf"))
 res=minSubArrayLen(7,nums)
 print(res)
+
+# === Revision Notes ===
+# Pattern: Variable-Size Sliding Window (Shrink While Valid — Minimum Length)
+# Method:
+#   - Expands right across the array, adding nums[right] to window_sum.
+#   - While window_sum >= target, records min_length = min(right - left + 1, min_length),
+#     subtracts nums[left], and increments left to tighten the window.
+#   - Returns 0 if min_length stayed at sentinel 999 (prefer float("inf") for N >= 999).
+# Time Complexity: O(N) — amortized 2N steps (each element added once, removed at most once).
+# Space Complexity: O(1) — constant scalar variables.
+# ======================

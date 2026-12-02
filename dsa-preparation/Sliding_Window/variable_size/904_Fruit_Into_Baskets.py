@@ -43,3 +43,14 @@ fruits=[1,2,1,1,1,1,1,3,3,3,3,3]
 fruits=[0,1,2,2]
 res=totalFruit(fruits)
 print(res)
+
+# === Revision Notes ===
+# Pattern: Variable-Size Sliding Window + Hash Map (At Most K=2 Distinct Elements)
+# Method:
+#   - Expands right and increments fruit frequency in fruite_count.
+#   - While len(fruite_count) > 2, decrements fruite_count[fruits[left]], deletes
+#     the key when its count hits 0, and advances left.
+#   - Updates max_length with the valid window length (right - left + 1).
+# Time Complexity: O(N) — each element enters and leaves the window at most once; O(1) dict ops.
+# Space Complexity: O(1) — dictionary holds at most 3 keys before shrinking to 2 (O(K) in general).
+# ======================

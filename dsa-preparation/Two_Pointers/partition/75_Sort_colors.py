@@ -68,3 +68,15 @@ nums=[2,0,0,1,2,1,1,0,0]
 # nums=[2,0,1]
 print(dutch_sort_colors(nums))
 
+# === Revision Notes ===
+# Pattern: 3-Way Partitioning / Dutch National Flag (plus Brute-Force Baseline)
+# Method:
+#   - sort_colors (brute force): nested i/j comparison swaps (O(N^2)).
+#   - dutch_sort_colors (optimal): uses low, mid, and high pointers while mid <= high:
+#       * nums[mid] == 2 -> swap with high, high -= 1 (keep mid to inspect swapped value)
+#       * nums[mid] == 0 -> swap with low, low += 1, mid += 1
+#       * nums[mid] == 1 -> mid += 1
+# Time Complexity: O(N) for dutch_sort_colors (single pass); O(N^2) for sort_colors.
+# Space Complexity: O(1) — in-place element swaps.
+# ======================
+

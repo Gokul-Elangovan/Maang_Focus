@@ -53,3 +53,14 @@ nums=[0,1,0,2,1,0,1,3,2,1,2,1]
 
 Results=trapping_Rain_water(nums)
 print(Results)
+
+# === Revision Notes ===
+# Pattern: Two Pointers — Opposite Direction with Running Prefix/Suffix Max
+# Method:
+#   - Tracks left, right, left_max, and right_max starting from both ends.
+#   - Always processes the smaller side (heights[left] <= heights[right] vs right):
+#     updates its running max if current height is >= max, otherwise adds
+#     (side_max - current_height) to water and steps inward.
+# Time Complexity: O(N) — single pass as left and right converge.
+# Space Complexity: O(1) — replaces O(N) prefix/suffix max arrays with scalar maxima.
+# ======================

@@ -14,3 +14,13 @@ def max_sum(nums, k):
 
 print(max_sum([2, 1, 5, 1, 3, 2], 3))
 # 70
+
+# === Revision Notes ===
+# Pattern: Fixed-Size Sliding Window
+# Method:
+#   - Computes initial window sum `sum(nums[:k])` and sets `max_sum = window_sum`.
+#   - Slides `right` from k to len(nums) - 1, adding incoming nums[right] and
+#     subtracting outgoing nums[right - k], updating max_sum each step.
+# Time Complexity: O(N) — O(k) initial sum + (N - k) O(1) window slides.
+# Space Complexity: O(1) — scalar variables only.
+# ======================

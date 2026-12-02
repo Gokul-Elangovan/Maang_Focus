@@ -42,3 +42,14 @@ def threesum():
 
 # print(threesum())
 print(threesum())
+
+# === Revision Notes ===
+# Pattern: Sorting + Fixed Anchor + Two Pointers (Opposite Direction) with Duplicate Skipping
+# Method:
+#   - Sorts nums in-place so two-pointer traversal works monotonically.
+#   - Fixes anchor `standard` from 0 to len(nums) - 3, skipping duplicate anchors.
+#   - Runs left = standard + 1 and right = len(nums) - 1 inward: shifts left/right on
+#     sum < 0 or > 0; on sum == 0, appends triplet and skips duplicate left/right values.
+# Time Complexity: O(N^2) — O(N log N) sort + O(N) anchor loop * O(N) two-pointer scan.
+# Space Complexity: O(1) auxiliary (excluding output list `triplets` and Timsort internals).
+# ======================

@@ -28,3 +28,14 @@ while left<right:
         left+=1
 
 print(max_area)
+
+# === Revision Notes ===
+# Pattern: Two Pointers — Opposite Direction (Greedy Shrink Shorter Boundary)
+# Method:
+#   - Starts pointers at both ends: left = 0, right = len(heights) - 1.
+#   - Computes area = min(heights[left], heights[right]) * (right - left) and updates max_area.
+#   - Moves the shorter wall inward (left += 1 if heights[left] <= heights[right], else right -= 1),
+#     since width always shrinks and only a taller limiting wall can increase the area.
+# Time Complexity: O(N) — single converging pass across the array.
+# Space Complexity: O(1) — constant scalar variables only.
+# ======================
