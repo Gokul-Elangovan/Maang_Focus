@@ -23,9 +23,9 @@ def rotated_Array_search( nums: list[int], target: int):
         mid=(left+right)//2
         # print(nums[mid],mid)
         # print(nums[left],nums[right],mid)
-        print(nums[mid])
+        # print(nums[mid])
         if nums[mid]==target:
-            print(mid)
+            # print(mid)
             return mid
 
         elif nums[left] <= nums[mid]:  # Left half is sorted
@@ -46,11 +46,11 @@ def rotated_Array_search( nums: list[int], target: int):
         
 
 
-nums = [4,5,6,7,0,1,2]
-# nums=[6,7,8,1,2,3,4,5]
+nums = [4,5,6,7,8,0,1,2]
+nums=[6,7,8,1,2,3,4,5]
 # nums=[1]
-target = 3
-nums=[5,1,3]
+target = 1
+# nums=[5,1,3]
 
 result = rotated_Array_search(nums,target)
 
