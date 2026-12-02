@@ -4,6 +4,7 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 ## Array
 |  |
 | ------- |
+| [0011-container-with-most-water](https://github.com/Gokul-Elangovan/Maang_Focus/tree/master/0011-container-with-most-water) |
 | [0074-search-a-2d-matrix](https://github.com/Gokul-Elangovan/Maang_Focus/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/Gokul-Elangovan/Maang_Focus/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 ## Binary Search
@@ -20,4 +21,12 @@ A collection of LeetCode questions to ace the coding interviews! - Created using
 |  |
 | ------- |
 | [0278-first-bad-version](https://github.com/Gokul-Elangovan/Maang_Focus/tree/master/0278-first-bad-version) |
+## Two Pointers
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Gokul-Elangovan/Maang_Focus/tree/master/0011-container-with-most-water) |
+## Greedy
+|  |
+| ------- |
+| [0011-container-with-most-water](https://github.com/Gokul-Elangovan/Maang_Focus/tree/master/0011-container-with-most-water) |
 <!---LeetCode Topics End-->
